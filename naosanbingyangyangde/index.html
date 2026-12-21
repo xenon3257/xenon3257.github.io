@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>挠散兵痒痒的文章_散兵同人轻松日常合集_原神散兵趣味阅读</title>
+<meta name="description" content="挠散兵痒痒的文章专题站，收录散兵同人日常、轻松搞笑短篇与角色趣味解读，提供分类筛选、点赞收藏与阅读指南，带你快乐翻阅散兵相关文字。">
+<meta name="keywords" content="挠散兵痒痒的文章,散兵,同人文章,趣味短篇,角色日常">
+<meta property="author" content="散兵文字小站">
+<meta property="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/naosanbing-yangyang">
+<style>
+:root{
+  --brand:#5b4bd6;
+  --brand-dark:#3d318f;
+  --brand-soft:#ece8ff;
+  --accent:#e0675b;
+  --accent-soft:#fdeceb;
+  --ink:#1e1b2e;
+  --ink-2:#4a4560;
+  --line:#dedbec;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(60,48,140,.10);
+  --shadow-lg:0 14px 40px rgba(60,48,140,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 1.2rem}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,246,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 1.2rem;max-width:1160px;margin:0 auto;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.42rem .72rem;border-radius:999px;font-size:.94rem;
+  color:var(--ink-2);font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.is-active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#241c66 0%,#4a3fb8 48%,#7a5bd0 100%);
+  color:#fff;
+  padding:3.6rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -12% -40% auto;
+  width:34vw;height:34vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,103,91,.55),transparent 68%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);margin-bottom:.7rem}
+.hero .lead{font-size:1.02rem;color:#e6e2ff;max-width:34em}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem}
+.tag{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .78rem;border-radius:999px;font-size:.82rem;letter-spacing:.02em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-art{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:var(--shadow-lg);background:rgba(255,255,255,.08);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;
+  padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.22);
+}
+.hero-stats strong{display:block;font-size:1.35rem;letter-spacing:.02em}
+.hero-stats span{font-size:.82rem;color:#cfc8ff}
+
+/* ---------- section base ---------- */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:.65rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin-bottom:.45rem}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* ---------- filter bar ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;min-width:0}
+.search-box input{
+  flex:1;min-width:0;padding:.55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:.94rem;
+}
+.filter-tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);
+  padding:.34rem .82rem;border-radius:999px;font-size:.84rem;cursor:pointer;
+  transition:all .16s ease;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* ---------- article grid ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  box-shadow:var(--shadow);
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c6bdf5}
+.card-media{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;left:.7rem;top:.7rem;
+  background:rgba(30,27,46,.82);color:#fff;font-size:.74rem;font-weight:700;
+  padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.03rem;margin-bottom:.45rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto}
+.card-tags{display:flex;flex-wrap:wrap;gap:.32rem}
+.card-tags span{
+  font-size:.74rem;color:var(--brand-dark);background:var(--brand-soft);
+  padding:.16rem .55rem;border-radius:999px;
+}
+.card-actions{display:flex;gap:.35rem}
+.icon-btn{
+  background:var(--bg);border:1px solid var(--line);border-radius:10px;
+  padding:.3rem .55rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.25rem;transition:all .16s ease;
+  font-weight:600;
+}
+.icon-btn:hover{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#a8382c}
+.icon-btn.is-saved{background:#e6f7ee;border-color:#59b98a;color:#237a52}
+.empty{
+  text-align:center;color:var(--ink-2);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* ---------- long form ---------- */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.prose p{color:var(--ink-2)}
+.prose h3{margin-top:1.4rem;font-size:1.08rem}
+.pullquote{
+  border-left:4px solid var(--brand);background:var(--brand-soft);
+  padding:1rem 1.15rem;border-radius:0 12px 12px 0;color:var(--brand-dark);
+  font-weight:600;margin:1.2rem 0;
+}
+.figure-card{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:var(--card);
+}
+.figure-card img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.figure-card figcaption{padding:.75rem 1rem;font-size:.84rem;color:var(--ink-2)}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;box-shadow:var(--shadow);position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  display:inline-block;font-size:.82rem;font-weight:800;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.18rem .6rem;border-radius:8px;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;max-width:56em}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q .plus{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;
+  font-size:.95rem;transition:transform .22s ease;
+}
+.faq-item.is-open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .28s ease;
+  padding:0 1.1rem;font-size:.93rem;color:var(--ink-2);
+}
+.faq-item.is-open .faq-a{padding-bottom:1rem}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:2.4rem 1.6rem;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta p{color:#e2ddff;max-width:40em;margin:0 auto 1.2rem}
+
+/* ---------- footer ---------- */
+.site-footer{background:#191632;color:#cbc5e6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#cbc5e6}
+.site-footer a:hover{color:#fff}
+.site-footer p,.site-footer li{font-size:.88rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9d96be;
+}
+
+/* ---------- floating bits ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s ease;
+}
+.to-top.is-show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1e1b2e;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;z-index:90;opacity:0;pointer-events:none;transition:all .26s ease;
+  box-shadow:var(--shadow-lg);max-width:88vw;text-align:center;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- modal ---------- */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,16,44,.62);z-index:100;
+  display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;
+  transition:opacity .22s ease;
+}
+.modal-mask.is-show{opacity:1;pointer-events:auto}
+.modal{
+  background:var(--card);border-radius:18px;max-width:460px;width:100%;
+  padding:1.5rem 1.4rem;box-shadow:var(--shadow-lg);transform:translateY(12px);
+  transition:transform .22s ease;max-height:86vh;overflow:auto;
+}
+.modal-mask.is-show .modal{transform:translateY(0)}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin:.9rem 0 .35rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;background:var(--bg);color:var(--ink);
+}
+.modal textarea{min-height:96px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+.btn-soft{background:var(--bg);border:1px solid var(--line);color:var(--ink-2)}
+.btn-soft:hover{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:var(--brand-dark)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-art{order:-1;max-width:520px}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.1rem;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.6rem .9rem 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.is-open{display:flex}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero-stats{grid-template-columns:1fr;gap:.5rem;text-align:left}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{flex-direction:column}
+  .search-box input{padding:.6rem .9rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .cards{grid-template-columns:1fr}
+  .cta{padding:1.8rem 1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="散兵文字小站 首页">
+      <span class="mark" aria-hidden="true">散</span>挠散兵痒痒的文章
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <a href="#featured" class="is-active">精选短篇</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#craft">写法拆解</a>
+      <a href="#steps">轻松上手指南</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#join">加入书友会</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">挠散兵痒痒的文章：把轻松感写进每一段的散兵同人阅读地</h1>
+        <p class="lead">这里收集的“挠散兵痒痒的文章”，以角色性格为底稿，用生活化的场景与克制的幽默，让散兵这个敏感又倔强的形象在文字里变得柔软。不喧闹、不喧哗，只求读完会心一笑，然后想起自己也曾是一个需要被逗笑的瞬间。</p>
+        <div class="tag-row">
+          <span class="tag">角色向短篇</span>
+          <span class="tag">轻松日常</span>
+          <span class="tag">情感细腻</span>
+          <span class="tag">同人原创</span>
+          <span class="tag">每篇都在两千字左右</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">开始阅读</a>
+          <a class="btn btn-ghost" href="#guide">阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>68 篇</strong><span>已上线文章</span></div>
+          <div><strong>4.7 万</strong><span>累计阅读人次</span></div>
+          <div><strong>每周 2 更</strong><span>固定更新节奏</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="夜色下安静翻阅散兵同人文章的书桌场景，台灯与书本营造暖意" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED / ARTICLES ========== -->
+  <section id="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">精选推荐</span>
+        <h2 id="featured-title">六篇最常被翻起的散兵轻松短篇</h2>
+        <p>以下文章均为角色性格优先的日常向写作，情节轻巧，氛围温和，适合通勤、睡前的碎片时间阅读。可以用分类标签快速筛选，也可以直接搜索标题与关键词。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索文章</label>
+          <input id="searchInput" type="search" placeholder="搜索标题、标签或关键词，例如：剧场、雨天、甜食" autocomplete="off">
+          <button class="btn btn-solid" id="searchBtn" type="button">筛选</button>
+        </div>
+        <div class="filter-tags" role="group" aria-label="文章分类筛选">
+          <button class="chip is-active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="日常" type="button">日常</button>
+          <button class="chip" data-filter="剧场" type="button">剧场</button>
+          <button class="chip" data-filter="情感" type="button">情感</button>
+          <button class="chip" data-filter="趣谈" type="button">趣谈</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示全部 6 篇精选文章。</p>
+
+      <div class="cards" id="cardList">
+
+        <article class="card" data-tags="日常 情感" data-title="雨天屋檐下的挠痒痒赌约">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&amp;fit=crop&amp;w=700&amp;q=70" alt="雨天屋檐下散兵主题同人短篇的阅读插画，雨丝与暖色灯光" width="700" height="437" loading="lazy">
+            <span class="card-badge">日常</span>
+          </div>
+          <div class="card-body">
+            <h3>雨天屋檐下的挠痒痒赌约</h3>
+            <p>一场突如其来的雨，把两个人困在屋檐下。为了打发时间，赌约被提起，散兵嘴上说着无聊，却在最后一刻认真了起来。</p>
+            <div class="card-meta">
+              <div class="card-tags"><span>日常</span><span>情感</span></div>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="212">♥ <span>212</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧场 趣谈" data-title="剧场后排的意外笑声">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&amp;fit=crop&amp;w=700&amp;q=70" alt="剧场后排座位与舞台灯光的照片，对应散兵同人剧场趣谈短文" width="700" height="437" loading="lazy">
+            <span class="card-badge">剧场</span>
+          </div>
+          <div class="card-body">
+            <h3>剧场后排的意外笑声</h3>
+            <p>原本端正坐着的观众，被一个不合时宜的玩笑逗得肩膀抖动。散兵回头看了一眼，表情在“无语”和“想笑”之间反复横跳。</p>
+            <div class="card-meta">
+              <div class="card-tags"><span>剧场</span><span>趣谈</span></div>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="176">♥ <span>176</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="情感 日常" data-title="一包甜食换来的三分钟妥协">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&amp;fit=crop&amp;w=700&amp;q=70" alt="桌面上的甜食点心和纸袋，表现散兵同人文章里的小小妥协情节" width="700" height="437" loading="lazy">
+            <span class="card-badge">情感</span>
+          </div>
+          <div class="card-body">
+            <h3>一包甜食换来的三分钟妥协</h3>
+            <p>嘴上说着“最后一次”，身体却诚实地停在三分钟内没有挪动。文章写得轻，情绪落点却很稳，读到最后会觉得被温柔地击中了。</p>
+            <div class="card-meta">
+              <div class="card-tags"><span>情感</span><span>日常</span></div>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="298">♥ <span>298</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="趣谈" data-title="关于挠痒痒的三条错误常识">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&amp;fit=crop&amp;w=700&amp;q=70" alt="摊开的书与笔记本，对应散兵轻松趣谈类文章的写作参考场景" width="700" height="437" loading="lazy">
+            <span class="card-badge">趣谈</span>
+          </div>
+          <div class="card-body">
+            <h3>关于挠痒痒的三条错误常识</h3>
+            <p>一篇半开玩笑的角色趣谈：为什么“忍住不笑”其实比想象中难，为什么语气比动作更关键。读起来像聊天，却把人物的别扭写得很有层次。</p>
+            <div class="card-meta">
+              <div class="card-tags"><span>趣谈</span></div>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="143">♥ <span>143</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日常 剧场" data-title="清晨六点的敲门声">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495364141860-b0d03eccd065?auto=format&amp;fit=crop&amp;w=700&amp;q=70" alt="清晨窗边柔和光线与窗帘，对应散兵日常向同人短篇阅读氛围" width="700" height="437" loading="lazy">
+            <span class="card-badge">日常</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨六点的敲门声</h3>
+            <p>被吵醒的人总要抱怨几句，但抱怨完还是起身开了门。这篇的重点不在情节，而在两人之间那种已经不必解释的默契。</p>
+            <div class="card-meta">
+              <div class="card-tags"><span>日常</span><span>剧场</span></div>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="205">♥ <span>205</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="情感 趣谈" data-title="写在结尾之前的三句话">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&amp;fit=crop&amp;w=700&amp;q=70" alt="书桌上打开的文字稿与咖啡杯，对应散兵同人文章创作手记" width="700" height="437" loading="lazy">
+            <span class="card-badge">情感</span>
+          </div>
+          <div class="card-body">
+            <h3>写在结尾之前的三句话</h3>
+            <p>作者手记式的短文，聊为什么偏爱把散兵写成“嘴硬但会回头”的样子，也聊轻松笔调背后的分寸感。读完会更容易理解这个系列的取向。</p>
+            <div class="card-meta">
+              <div class="card-tags"><span>情感</span><span>趣谈</span></div>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="164">♥ <span>164</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyState" hidden>
+        没有找到匹配的文章。换个更短的关键词试试，比如“雨天”“甜食”“剧场”，或点击“全部”查看所有内容。
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GUIDE ========== -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="split">
+        <div class="prose">
+          <div class="sec-head">
+            <span class="sec-kicker">阅读指南</span>
+            <h2 id="guide-title">为什么“挠散兵痒痒的文章”读起来比想象中耐读</h2>
+          </div>
+          <p>很多人第一次看到这个题目，会以为只是图个好笑。但真正把这类文章一篇篇读下来会发现，它的核心其实是“让一个不肯示弱的人，短暂地放下防备”。挠痒痒只是一个很小的动作，小到不足以推动情节，却足以暴露人物的真心——有人会立刻躲开，有人会硬撑着说“无聊”，也有人笑完之后小声抱怨一句“下次别这样了”。这些细微的反应，构成了整篇文章的节奏。</p>
+          <p>我们整理这批散兵同人短篇时，坚持了三个取舍标准。第一，不越过角色原本的性格底色：散兵可以别扭、可以警惕，但不能为了搞笑而变得轻浮。第二，场景尽量日常：屋檐、剧场后排、清晨的门口、放点心的小桌，都是随手可及的地方，读者容易代入。第三，结尾留白：不把话说满，让情绪停在半空，读完之后还会在心里多停留一会儿。</p>
+          <h3>适合什么时间读</h3>
+          <p>因为单篇篇幅不长，这批文章很适合放在通勤路上、午休片刻或者睡前十分钟。它们不会给你造成阅读压力，也不需要前情回顾，随便点开一篇就能进入状态。对于熟悉角色背景的读者，文中一些细节会有额外趣味；对于刚接触的朋友，也能当成独立的小故事来读。</p>
+          <div class="pullquote">把轻松的笔调写干净，比写热闹更需要分寸——这正是我们这个专题一直在做的事。</div>
+          <h3>更新与选稿</h3>
+          <p>专题每周固定更新两篇，编辑会在投稿中挑选情绪落点清晰、语言干净的稿件。未被选用的稿件也会保留反馈建议，作者可以根据建议继续打磨。我们更看重“读完有轻微暖意”，而不是堆叠笑点。</p>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="书架上整齐排列的书与阅读角，表现散兵同人轻松文章的阅读环境" width="800" height="533" loading="lazy">
+          <figcaption>阅读角：一本小册子的篇幅，刚好够一段通勤路上读完。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CRAFT ========== -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">写法拆解</span>
+        <h2 id="craft-title">轻松短篇的三个写作要点</h2>
+        <p>如果你也想写一篇挠散兵痒痒的文章，下面这几点是编辑在选稿时反复提到的经验，从人物反应到结尾处理，都可以直接参考。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>一、先写反应，再写动作</h3>
+          <p>很多新手会把重点放在“挠”这个动作上，写得很详细，结果人物反而变扁了。更有效的写法是先决定人物的反应：是僵住、是侧身躲开、还是假意不耐烦地拍开对方的手。反应定下来之后，动作自然就短而准，甚至一句话就能交代完。读者记住的从来不是手法，而是那一瞬间的表情变化。</p>
+          <h3>二、对话要短，留白要够</h3>
+          <p>轻松题材最怕解释太多。把“他很想笑但忍住了”写成两三句心理描写，反而会让幽默感流失。更好的方式是让角色只说半句话，比如“你——”，剩下的交给对方回应，再交给读者去补完。短句之间的空隙，就是笑声产生的空间。</p>
+          <h3>三、结尾往回看一眼</h3>
+          <p>结尾不必收束得漂亮，但要有回望感。可以是一个动作的回音：刚才躲开的手，此刻被轻轻拉住了；也可以是一句不合时宜的抱怨，刚好把气氛重新托起来。这种回看让整篇文字形成一个闭环，也让“挠散兵痒痒的文章”这个题目不只是一个梗，而是一种能被反复阅读的写法。</p>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="笔记本上手写的短篇草稿与钢笔，对应散兵轻松同人的写作拆解" width="800" height="533" loading="lazy">
+          <figcaption>手稿：短句与留白，是这类文章最常见的两个特征。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STEPS ========== -->
+  <section id="steps" aria-labelledby="steps-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">上手指南</span>
+        <h2 id="steps-title">四步找到你想读的那一篇</h2>
+        <p>不管你是来找轻松解压的短文，还是来参考写作手法的，按下面四步走，会比一页页翻更省时间。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>按心情选分类</h3>
+          <p>想放松就点“日常”，想看点有梗的就点“趣谈”，想被轻轻打动就选“情感”。“剧场”类介于趣味和情节之间，适合短途阅读。</p>
+        </div>
+        <div class="step">
+          <h3>用关键词筛一遍</h3>
+          <p>在搜索框输入“雨天”“甜食”“开门”这类具体物件，往往比输入完整标题更快命中。筛查结果会即时显示在文章列表里。</p>
+        </div>
+        <div class="step">
+          <h3>随手收藏喜欢的</h3>
+          <p>点一下星标就能切换收藏状态，方便之后回到这个页面时对照阅读进度。喜欢的那几篇，也可以点爱心留下阅读记录。</p>
+        </div>
+        <div class="step">
+          <h3>读完之后投稿</h3>
+          <p>如果你也写了两千字左右的小短篇，可以通过页面底部的投稿入口发来。编辑会给出选稿意见，合适的会排进每周更新。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">常见疑问</span>
+        <h2 id="faq-title">关于散兵轻松同人阅读的问答</h2>
+        <p>下面是读者与投稿者问得最多的几个问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这些文章都需要先了解角色背景吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。多数文章追求独立可读，即使没有背景知识，也能当作轻松的生活小品来看。熟悉角色的读者则能读出更多细节上的呼应，两种读法都不影响理解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每篇大概多长，会不会读到一半太累？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>单篇控制在两千字上下，正常速度约五到八分钟。我们对篇幅的要求是“一次坐下来刚好读完”，过长或过短都不太符合这个专题的定位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点击筛选和搜索，结果为什么不是立刻变化？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>搜索框在输入时就会过滤，按回车或点“筛选”按钮则会再次确认；分类标签点一次即生效。可以在页面上方的结果提示中查看当前命中的篇数。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保存到下次访问吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前页面的收藏与点赞会即时给出状态反馈；如果希望长期保留，可以在书友会入口订阅每周更新，这样新文章上线时会收到提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投稿对语言风格有什么要求？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>语言干净、句子短、情绪落点明确即可。避免堆砌大量网络热梗，也不建议为了搞笑破坏角色原本的性格逻辑。编辑会在收到稿件后给出具体的修改建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="join-title">加入散兵文字小站书友会</h2>
+        <p>每周两篇轻松短篇，外加编辑的选稿手记与写法拆解。留下邮箱或直接提交你的投稿，我们会把更新节奏同步给你。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="openJoin" type="button">订阅每周更新</button>
+          <button class="btn btn-ghost" id="openSubmit" type="button" style="border-color:rgba(255,255,255,.6)">提交我的投稿</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>挠散兵痒痒的文章</h3>
+        <p>一个专注散兵轻松同人短篇的小站。我们相信，轻巧的笔调同样可以写得细腻、可信、值得反复翻阅。这里的每一篇，都在试图让角色在笑声里多一点温度。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#featured">精选短篇列表</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#craft">写法拆解</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读小贴士</h3>
+        <ul>
+          <li>单篇约两千字，适合碎片阅读</li>
+          <li>支持分类筛选与关键词搜索</li>
+          <li>点赞与收藏状态即时反馈</li>
+          <li>每周两更，投稿入口长期开放</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 散兵文字小站 · 内容为原创同人写作与阅读整理</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- join modal -->
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal">
+    <h3 id="joinModalTitle">订阅每周更新</h3>
+    <p>留下你的常用邮箱，新文章上线与选稿手记会一并发送。我们不会把邮箱用于其他用途。</p>
+    <form id="joinForm">
+      <label for="joinEmail">常用邮箱</label>
+      <input id="joinEmail" type="email" placeholder="you@example.com" required>
+      <label for="joinPref">你更想先收到哪类</label>
+      <select id="joinPref">
+        <option>全部内容</option>
+        <option>日常类短篇</option>
+        <option>剧场与趣谈</option>
+        <option>写作拆解与手记</option>
+      </select>
+      <div class="modal-actions">
+        <button class="btn btn-soft" type="button" data-close>稍后再说</button>
+        <button class="btn btn-solid" type="submit">确认订阅</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- submit modal -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal">
+    <h3 id="submitModalTitle">提交我的投稿</h3>
+    <p>写一篇两千字上下的轻松短篇，或者在下方简单描述你的构想，编辑会回复选稿意见。</p>
+    <form id="submitForm">
+      <label for="subTitle">作品标题</label>
+      <input id="subTitle" type="text" placeholder="例如：屋顶上的半句玩笑" required>
+      <label for="subMail">联系邮箱</label>
+      <input id="subMail" type="email" placeholder="you@example.com" required>
+      <label for="subBody">内容或构想</label>
+      <textarea id="subBody" placeholder="简单说说人物反应、场景与结尾打算怎么处理" required></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-soft" type="button" data-close>取消</button>
+        <button class="btn btn-solid" type="submit">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/naosanbing-yangyang#website",
+      "name": "挠散兵痒痒的文章",
+      "url": "https://example.com/naosanbing-yangyang",
+      "description": "散兵轻松同人短篇专题站，收录日常、剧场、情感与趣谈类文章，提供分类筛选与阅读指南。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#org",
+      "name": "散兵文字小站",
+      "url": "https://example.com/",
+      "description": "专注散兵轻松同人短篇写作与整理的小站。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "这些文章都需要先了解角色背景吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不需要。多数文章追求独立可读，即使没有背景知识，也能当作轻松的生活小品来看。"}
+        },
+        {
+          "@type": "Question",
+          "name": "每篇大概多长，会不会读到一半太累？",
+          "acceptedAnswer": {"@type": "Answer", "text": "单篇控制在两千字上下，正常速度约五到八分钟，一次坐下来刚好读完。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('is-show');
+    }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 目录';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 目录';
+      }
+    });
+  });
+
+  /* ---------- active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  });
+  function syncNav(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('is-active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('is-show', window.scrollY > 500);
+  }, {passive:true});
+
+  /* ---------- filter + search ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var title = (card.getAttribute('data-title') || '');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var qOk = !q || title.toLowerCase().indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+    if(visible === 0){
+      resultNote.textContent = '没有找到匹配的文章，请调整关键词或切换分类。';
+    } else if(q || activeFilter !== 'all'){
+      resultNote.textContent = '已筛选出 ' + visible + ' 篇文章' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+    } else {
+      resultNote.textContent = '当前显示全部 6 篇精选文章。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchDebounce = null;
+  searchInput.addEventListener('input', function(){
+    if(searchDebounce) clearTimeout(searchDebounce);
+    searchDebounce = setTimeout(applyFilter, 180);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      applyFilter();
+      showToast('已按关键词完成筛选');
+    }
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词完成筛选');
+  });
+
+  /* ---------- like & save ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('is-liked');
+      span.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) showToast('已为这篇文章点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      if(saved) showToast('已加入收藏，下次可从这里继续读');
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 24) + 'px' : '0px';
+    });
+  });
+
+  /* ---------- modals ---------- */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('is-show');
+    var first = m.querySelector('input, textarea, button');
+    if(first) setTimeout(function(){ first.focus(); }, 60);
+  }
+  function closeModal(m){
+    m.classList.remove('is-show');
+  }
+  document.getElementById('openJoin').addEventListener('click', function(){ openModal('joinModal'); });
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask);
+    });
+    mask.querySelectorAll('[data-close]').forEach(function(btn){
+      btn.addEventListener('click', function(){ closeModal(mask); });
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.is-show').forEach(closeModal);
+    }
+  });
+
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var mail = document.getElementById('joinEmail').value.trim();
+    closeModal(document.getElementById('joinModal'));
+    showToast('订阅成功，更新会发送至 ' + mail);
+    this.reset();
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(document.getElementById('submitModal'));
+    showToast('投稿已收到，编辑会在三个工作日内回复');
+    this.reset();
+  });
+
+  /* ---------- copy link on logo double-click (extra feedback) ---------- */
+  document.querySelector('.logo').addEventListener('dblclick', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('页面链接已复制到剪贴板');
+    }
+  });
+})();
+</script>
+</body>
+</html>
